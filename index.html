@@ -1,0 +1,2327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jaya Uni'ang — Fresh. Trusted. Delivered. FMCG Across Sabah Since 1983.</title>
+<meta name="description" content="Jaya Uni'ang Sdn. Bhd. — Sabah's trusted FMCG distributor since 1983. 5 warehouses, hundreds of products, one promise: we move what Sabah consumes.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=DM+Sans:ital,opsz,wght@0,9..40,300..900;1,9..40,300..900&display=swap" rel="stylesheet">
+
+<style>
+/* =================================================================
+   JAYA UNI'ANG — FMCG
+   Palette: Deep forest green · Warm terracotta · Paper cream
+   Mood: Fresh, trusted, energetic, market-warm
+   ================================================================= */
+
+:root {
+  --forest: #1a3d2e;
+  --forest-dark: #0f2a1e;
+  --forest-mid: #2d5a43;
+  --sage: #c5d4c1;
+  --sage-light: #e5ece0;
+
+  --terracotta: #d96642;
+  --terracotta-dark: #b84f2e;
+  --amber: #e8a33d;
+  --coral: #e87961;
+
+  --paper: #f8f4ea;
+  --paper-dark: #f0e8d4;
+  --ink: #1a1a15;
+  --ink-mid: #4a4a42;
+  --ink-light: #7a7a72;
+  --line: rgba(26, 61, 46, 0.12);
+  --white: #ffffff;
+
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --container: 1320px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* =================================================================
+   TOP STRIP
+   ================================================================= */
+.top-strip {
+  background: var(--forest-dark);
+  color: var(--paper);
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  padding: 0.5rem 0;
+}
+.top-strip-inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.top-strip-left {
+  display: flex;
+  gap: 1.5rem;
+  opacity: 0.85;
+}
+.top-strip-left span::before {
+  content: "●";
+  color: var(--terracotta);
+  margin-right: 0.5rem;
+  font-size: 0.5rem;
+  vertical-align: middle;
+}
+.top-strip-right a {
+  color: var(--paper);
+  font-weight: 500;
+  opacity: 0.9;
+  transition: opacity 0.2s;
+}
+.top-strip-right a:hover { opacity: 1; color: var(--amber); }
+
+/* =================================================================
+   HEADER
+   ================================================================= */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  transition: box-shadow 0.3s ease;
+}
+.header.scrolled {
+  box-shadow: 0 4px 24px rgba(26, 61, 46, 0.08);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 2rem;
+  max-width: var(--container);
+  margin: 0 auto;
+  gap: 2rem;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-shrink: 0;
+}
+.brand-mark {
+  width: 48px;
+  height: 48px;
+  background: var(--forest);
+  color: var(--paper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.5rem;
+  font-style: italic;
+  border-radius: 50%;
+  position: relative;
+  transition: all 0.4s var(--ease);
+}
+.brand-mark::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border: 1.5px solid var(--terracotta);
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.brand:hover .brand-mark { background: var(--terracotta); transform: rotate(12deg); }
+.brand:hover .brand-mark::after { opacity: 1; }
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+.brand-name {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 1.25rem;
+  color: var(--forest);
+  letter-spacing: -0.01em;
+}
+.brand-sub {
+  font-size: 0.7rem;
+  color: var(--ink-light);
+  letter-spacing: 0.04em;
+  margin-top: 2px;
+}
+.nav-links {
+  display: flex;
+  gap: 2.25rem;
+  align-items: center;
+}
+.nav-links a {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--ink);
+  position: relative;
+  padding: 0.4rem 0;
+  transition: color 0.2s ease;
+}
+.nav-links a::before {
+  content: "";
+  position: absolute;
+  left: -0.4rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0;
+  height: 0;
+  background: var(--terracotta);
+  border-radius: 50%;
+  transition: all 0.3s var(--ease);
+}
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--forest);
+}
+.nav-links a:hover::before,
+.nav-links a.active::before {
+  width: 6px;
+  height: 6px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.5rem;
+  background: var(--forest);
+  color: var(--paper);
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-radius: 100px;
+  transition: all 0.3s var(--ease);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.btn:hover {
+  background: var(--terracotta);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(217, 102, 66, 0.35);
+}
+.btn-terra { background: var(--terracotta); color: var(--paper); }
+.btn-terra:hover { background: var(--terracotta-dark); }
+.btn-outline {
+  background: transparent;
+  color: var(--forest);
+  border: 1.5px solid var(--forest);
+}
+.btn-outline:hover { background: var(--forest); color: var(--paper); }
+.btn-large { padding: 1.05rem 2rem; font-size: 0.98rem; }
+.btn-arrow { transition: transform 0.3s ease; display: inline-block; }
+.btn:hover .btn-arrow { transform: translateX(4px); }
+
+.menu-toggle {
+  display: none;
+  width: 36px;
+  height: 36px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+.menu-toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--forest);
+  transition: transform 0.3s ease;
+}
+
+/* =================================================================
+   HERO — BENTO GRID
+   ================================================================= */
+.hero {
+  padding: 3.5rem 0 6rem;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -10%;
+  width: 60%;
+  height: 100%;
+  background: radial-gradient(ellipse at center, rgba(197, 212, 193, 0.3) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+  position: relative;
+  z-index: 1;
+}
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--forest);
+  letter-spacing: 0.05em;
+}
+.hero-eyebrow-line {
+  width: 40px;
+  height: 1px;
+  background: var(--terracotta);
+}
+.hero-eyebrow-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--terracotta);
+  border-radius: 50%;
+  animation: pulse 2s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.3); opacity: 0.7; }
+}
+.hero-meta {
+  display: flex;
+  gap: 2rem;
+  font-size: 0.82rem;
+  color: var(--ink-mid);
+  font-weight: 500;
+}
+.hero-meta strong {
+  color: var(--forest);
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.2rem;
+  font-weight: 600;
+}
+
+.hero-title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(3rem, 8vw, 7rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  color: var(--forest);
+  margin-bottom: 2.5rem;
+  position: relative;
+  z-index: 1;
+}
+.hero-title em {
+  font-style: italic;
+  color: var(--terracotta);
+  font-weight: 400;
+  position: relative;
+}
+.hero-title em::after {
+  content: "";
+  position: absolute;
+  bottom: 0.1em;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: var(--amber);
+  opacity: 0.3;
+  z-index: -1;
+}
+.hero-title .underline {
+  text-decoration: underline;
+  text-decoration-color: var(--terracotta);
+  text-decoration-thickness: 4px;
+  text-underline-offset: 8px;
+}
+
+.hero-bento {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 1.25rem;
+  position: relative;
+  z-index: 1;
+}
+
+.bento {
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.4s var(--ease);
+}
+.bento:hover { transform: translateY(-4px); }
+
+.bento-lede {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  background: var(--forest);
+  color: var(--paper);
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 480px;
+  position: relative;
+}
+.bento-lede::before {
+  content: "";
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  width: 60px;
+  height: 60px;
+  border: 1.5px solid var(--terracotta);
+  border-radius: 50%;
+}
+.bento-lede::after {
+  content: "★";
+  position: absolute;
+  top: 2.7rem;
+  right: 2.7rem;
+  color: var(--terracotta);
+  font-size: 1.5rem;
+}
+.bento-lede-text {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.5rem;
+  line-height: 1.4;
+  opacity: 0.92;
+  max-width: 380px;
+}
+.bento-lede-body {
+  font-size: 1rem;
+  line-height: 1.65;
+  opacity: 0.78;
+  max-width: 420px;
+}
+.bento-lede-ctas {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+.bento-lede .btn-outline {
+  color: var(--paper);
+  border-color: rgba(248, 244, 234, 0.4);
+}
+.bento-lede .btn-outline:hover {
+  background: var(--paper);
+  color: var(--forest);
+  border-color: var(--paper);
+}
+
+.bento-image {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  min-height: 480px;
+  background: var(--sage);
+  position: relative;
+}
+.bento-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.bento-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(15, 42, 30, 0.6) 100%);
+}
+.bento-image-badge {
+  position: absolute;
+  bottom: 2rem;
+  left: 2rem;
+  right: 2rem;
+  color: var(--paper);
+  z-index: 2;
+}
+.bento-image-badge-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+.bento-image-badge-title {
+  font-family: var(--serif);
+  font-size: 1.65rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.bento-stat {
+  background: var(--terracotta);
+  color: var(--paper);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+.bento-stat::before {
+  content: "";
+  position: absolute;
+  bottom: -40%;
+  right: -40%;
+  width: 200px;
+  height: 200px;
+  background: rgba(248, 244, 234, 0.08);
+  border-radius: 50%;
+}
+.bento-stat-num {
+  font-family: var(--serif);
+  font-size: 4.5rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  position: relative;
+}
+.bento-stat-num sup {
+  font-size: 1.5rem;
+  vertical-align: super;
+  font-style: italic;
+  font-weight: 400;
+  margin-left: 0.2rem;
+}
+.bento-stat-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  opacity: 0.92;
+  position: relative;
+}
+
+.bento-stat-alt {
+  background: var(--amber);
+  color: var(--forest-dark);
+}
+.bento-stat-alt::before { background: rgba(15, 42, 30, 0.08); }
+
+.bento-quote {
+  background: var(--sage-light);
+  color: var(--forest);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+}
+.bento-quote::before {
+  content: "\201C";
+  position: absolute;
+  top: 0.5rem;
+  left: 1.5rem;
+  font-family: var(--serif);
+  font-size: 5rem;
+  line-height: 1;
+  color: var(--terracotta);
+  opacity: 0.4;
+}
+.bento-quote-text {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.25rem;
+  line-height: 1.35;
+  color: var(--forest-dark);
+  position: relative;
+  z-index: 1;
+  margin-top: 1rem;
+}
+.bento-quote-attrib {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+/* =================================================================
+   TICKER STRIP
+   ================================================================= */
+.ticker {
+  background: var(--forest);
+  color: var(--paper);
+  padding: 1.5rem 0;
+  overflow: hidden;
+  position: relative;
+  border-top: 1px solid rgba(248, 244, 234, 0.1);
+  border-bottom: 1px solid rgba(248, 244, 234, 0.1);
+}
+.ticker-track {
+  display: flex;
+  gap: 4rem;
+  white-space: nowrap;
+  animation: ticker 50s linear infinite;
+  font-family: var(--serif);
+  font-size: 2rem;
+  font-weight: 400;
+  font-style: italic;
+}
+.ticker-track span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4rem;
+}
+.ticker-track span::after {
+  content: "✦";
+  color: var(--terracotta);
+  font-style: normal;
+  font-size: 1.5rem;
+}
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* =================================================================
+   SECTIONS — COMMONS
+   ================================================================= */
+section { padding: 6rem 0; position: relative; }
+
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  margin-bottom: 1.25rem;
+}
+.section-label::before {
+  content: "";
+  width: 24px;
+  height: 2px;
+  background: var(--terracotta);
+}
+
+.section-title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--forest);
+  max-width: 800px;
+}
+.section-title em { font-style: italic; color: var(--terracotta); }
+
+.section-intro {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--ink-mid);
+  max-width: 620px;
+  margin-top: 1.5rem;
+}
+
+/* =================================================================
+   ABOUT / HERITAGE
+   ================================================================= */
+.about { background: var(--paper); }
+.about-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: end;
+  margin-bottom: 4rem;
+}
+.about-num {
+  font-family: var(--serif);
+  font-size: clamp(6rem, 14vw, 11rem);
+  font-weight: 300;
+  line-height: 0.85;
+  color: var(--forest);
+  letter-spacing: -0.05em;
+  position: relative;
+}
+.about-num em {
+  font-style: italic;
+  color: var(--terracotta);
+}
+.about-num-label {
+  font-size: 0.9rem;
+  color: var(--ink-mid);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+.about-body {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--ink);
+}
+.about-body p { margin-bottom: 1.25rem; }
+.about-body strong { color: var(--forest); font-weight: 600; }
+
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+.about-card {
+  background: var(--sage-light);
+  padding: 2rem;
+  border-radius: 16px;
+  border-left: 4px solid var(--terracotta);
+  transition: all 0.4s var(--ease);
+}
+.about-card:hover {
+  background: var(--forest);
+  color: var(--paper);
+  transform: translateY(-4px);
+}
+.about-card:hover h5 { color: var(--amber); }
+.about-card:hover p { color: var(--paper); }
+.about-card h5 {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  transition: color 0.3s ease;
+}
+.about-card p {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.15rem;
+  line-height: 1.4;
+  color: var(--forest);
+  transition: color 0.3s ease;
+}
+
+/* =================================================================
+   VALUES — HORIZONTAL STRIP
+   ================================================================= */
+.values {
+  background: var(--forest);
+  color: var(--paper);
+  padding: 5rem 0;
+}
+.values-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 2rem;
+  margin-bottom: 3.5rem;
+  flex-wrap: wrap;
+}
+.values-head .section-label { color: var(--amber); }
+.values-head .section-label::before { background: var(--amber); }
+.values-head .section-title { color: var(--paper); }
+.values-head .section-title em { color: var(--amber); }
+
+.values-strip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0;
+}
+.value-block {
+  padding: 2.5rem 1.5rem;
+  border-right: 1px solid rgba(248, 244, 234, 0.12);
+  transition: background 0.4s var(--ease);
+  position: relative;
+}
+.value-block:last-child { border-right: none; }
+.value-block:hover { background: var(--forest-dark); }
+.value-num {
+  display: inline-block;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--terracotta);
+  margin-bottom: 1.5rem;
+  padding: 0.3rem 0.9rem;
+  border: 1px solid var(--terracotta);
+  border-radius: 100px;
+  font-weight: 500;
+}
+.value-block h4 {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+  line-height: 1.2;
+}
+.value-block p {
+  font-size: 0.9rem;
+  opacity: 0.75;
+  line-height: 1.55;
+}
+
+/* =================================================================
+   PRODUCTS — ASYMMETRIC MAGAZINE LAYOUT
+   ================================================================= */
+.products { background: var(--paper); padding: 8rem 0; }
+.products-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: end;
+  margin-bottom: 5rem;
+}
+.products-head-right {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--ink-mid);
+  max-width: 440px;
+}
+
+.product-row {
+  display: grid;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+.product-row-a {
+  grid-template-columns: 1.2fr 1fr;
+}
+.product-row-b {
+  grid-template-columns: 1fr 1.2fr;
+}
+.product-row-c {
+  grid-template-columns: 1.2fr 1fr;
+}
+
+.product-card {
+  background: var(--white);
+  border-radius: 20px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
+  border: 1px solid var(--line);
+}
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 30px 50px -20px rgba(26, 61, 46, 0.25);
+}
+.product-card-reverse { direction: rtl; }
+.product-card-reverse > * { direction: ltr; }
+
+.product-img {
+  overflow: hidden;
+  position: relative;
+  min-height: 340px;
+}
+.product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease);
+}
+.product-card:hover .product-img img { transform: scale(1.05); }
+
+.product-body {
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.product-cat {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.product-cat-num {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1rem;
+}
+.product-body h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 2.2rem;
+  line-height: 1.1;
+  color: var(--forest);
+  margin-bottom: 1rem;
+  letter-spacing: -0.015em;
+}
+.product-body h3 em { font-style: italic; color: var(--terracotta); }
+.product-body p {
+  font-size: 0.98rem;
+  color: var(--ink-mid);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+.product-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+.product-tag {
+  font-size: 0.78rem;
+  padding: 0.4rem 0.85rem;
+  background: var(--sage-light);
+  color: var(--forest);
+  border-radius: 100px;
+  font-weight: 500;
+}
+.product-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--forest);
+  transition: color 0.2s ease;
+  align-self: flex-start;
+}
+.product-link:hover { color: var(--terracotta); }
+.product-link svg { transition: transform 0.3s ease; }
+.product-link:hover svg { transform: translateX(4px); }
+
+.product-side {
+  background: var(--forest);
+  color: var(--paper);
+  border-radius: 20px;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.product-side-num {
+  font-family: var(--serif);
+  font-size: 4rem;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--amber);
+  font-style: italic;
+  margin-bottom: 0.5rem;
+}
+.product-side h4 {
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  font-weight: 500;
+  line-height: 1.25;
+  margin-bottom: 1rem;
+}
+.product-side p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  opacity: 0.8;
+}
+.product-side-alt { background: var(--terracotta); }
+.product-side-alt .product-side-num { color: var(--paper); }
+.product-side-cream { background: var(--sage-light); color: var(--forest); }
+.product-side-cream .product-side-num { color: var(--terracotta); }
+
+/* =================================================================
+   DISTRIBUTION / MAP
+   ================================================================= */
+.distribution {
+  background: var(--sage-light);
+  position: relative;
+  overflow: hidden;
+}
+.distribution::before {
+  content: "";
+  position: absolute;
+  top: -200px;
+  left: -200px;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(217, 102, 66, 0.1) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.dist-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: end;
+  margin-bottom: 4rem;
+}
+
+.dist-bento {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 1.5rem;
+}
+
+.dist-map {
+  background: var(--forest);
+  border-radius: 20px;
+  padding: 2.5rem;
+  position: relative;
+  overflow: hidden;
+}
+.dist-map::before {
+  content: "SABAH";
+  position: absolute;
+  bottom: 1rem;
+  right: 2rem;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 3rem;
+  color: rgba(248, 244, 234, 0.08);
+  letter-spacing: 0.1em;
+}
+.dist-map svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.dist-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.dist-item {
+  background: var(--paper);
+  border-radius: 14px;
+  padding: 1.25rem 1.5rem;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1rem;
+  align-items: center;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+.dist-item:hover {
+  background: var(--white);
+  border-color: var(--terracotta);
+  transform: translateX(4px);
+}
+.dist-item-year {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.3rem;
+  color: var(--terracotta);
+  font-weight: 500;
+  min-width: 50px;
+}
+.dist-item-name {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--forest);
+  margin-bottom: 0.15rem;
+}
+.dist-item-loc {
+  font-size: 0.8rem;
+  color: var(--ink-light);
+  line-height: 1.4;
+}
+.dist-item-tel {
+  font-size: 0.85rem;
+  color: var(--forest);
+  font-weight: 500;
+}
+.dist-item-tel:hover { color: var(--terracotta); }
+.dist-item-hq {
+  background: var(--forest);
+}
+.dist-item-hq .dist-item-name { color: var(--paper); }
+.dist-item-hq .dist-item-loc { color: rgba(248, 244, 234, 0.6); }
+.dist-item-hq .dist-item-tel { color: var(--amber); }
+.dist-item-hq .dist-item-year { color: var(--amber); }
+.dist-item-hq:hover { background: var(--forest-dark); border-color: var(--amber); }
+
+.dist-badge {
+  display: inline-block;
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.55rem;
+  background: var(--terracotta);
+  color: var(--paper);
+  border-radius: 4px;
+  margin-left: 0.5rem;
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+/* =================================================================
+   CUSTOMERS — MASONRY-ISH GRID
+   ================================================================= */
+.customers { background: var(--paper); }
+.customers-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: end;
+  margin-bottom: 4rem;
+}
+.customers-head-right p {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--ink-mid);
+}
+
+.customers-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+.channel {
+  background: var(--white);
+  border-radius: 18px;
+  padding: 1.75rem;
+  transition: all 0.4s var(--ease);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  min-height: 220px;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+.channel::before {
+  content: "";
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  width: 80px;
+  height: 80px;
+  background: var(--amber);
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.channel:hover {
+  background: var(--forest);
+  color: var(--paper);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -15px rgba(26, 61, 46, 0.3);
+}
+.channel:hover::before { opacity: 0.9; }
+.channel:hover .channel-icon { background: var(--terracotta); color: var(--paper); }
+.channel:hover h4 { color: var(--paper); }
+.channel:hover p { color: rgba(248, 244, 234, 0.75); }
+.channel-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--sage-light);
+  color: var(--forest);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+.channel-icon svg { width: 22px; height: 22px; }
+.channel h4 {
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--forest);
+  margin-bottom: 0.5rem;
+  transition: color 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+.channel p {
+  font-size: 0.85rem;
+  color: var(--ink-mid);
+  line-height: 1.55;
+  transition: color 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+
+/* Featured channel - double wide */
+.channel-feature {
+  grid-column: span 2;
+  background: var(--terracotta);
+  color: var(--paper);
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.channel-feature::before { display: none; }
+.channel-feature:hover {
+  background: var(--terracotta-dark);
+}
+.channel-feature h4 {
+  font-size: 2rem;
+  color: var(--paper);
+  margin-bottom: 0.75rem;
+  line-height: 1.1;
+}
+.channel-feature p {
+  font-size: 0.95rem;
+  color: rgba(248, 244, 234, 0.85);
+  max-width: 380px;
+}
+.channel-feature:hover h4 { color: var(--paper); }
+.channel-feature:hover p { color: rgba(248, 244, 234, 0.85); }
+.channel-feature .channel-icon {
+  background: rgba(248, 244, 234, 0.15);
+  color: var(--paper);
+}
+.channel-feature:hover .channel-icon {
+  background: var(--paper);
+  color: var(--terracotta);
+}
+
+/* =================================================================
+   CTA BANNER
+   ================================================================= */
+.cta-banner {
+  background: var(--forest);
+  color: var(--paper);
+  padding: 5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+.cta-banner::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -100px;
+  transform: translateY(-50%);
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(232, 163, 61, 0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+.cta-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  position: relative;
+}
+.cta-grid h2 {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 4.5vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--paper);
+}
+.cta-grid h2 em { font-style: italic; color: var(--amber); }
+.cta-grid .section-label { color: var(--amber); }
+.cta-grid .section-label::before { background: var(--amber); }
+.cta-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: flex-start;
+}
+.cta-right p {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: rgba(248, 244, 234, 0.8);
+  margin-bottom: 0.75rem;
+}
+
+/* =================================================================
+   CONTACT
+   ================================================================= */
+.contact { background: var(--paper); }
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 3rem;
+  align-items: start;
+  margin-top: 3rem;
+}
+
+.contact-form {
+  background: var(--white);
+  padding: 3rem;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+}
+.contact-form h3 {
+  font-family: var(--serif);
+  font-size: 1.9rem;
+  font-weight: 500;
+  color: var(--forest);
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.01em;
+}
+.contact-form h3 em { font-style: italic; color: var(--terracotta); }
+.contact-form > p {
+  color: var(--ink-mid);
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.form-field { display: flex; flex-direction: column; margin-bottom: 1rem; }
+.form-field label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--forest);
+  margin-bottom: 0.5rem;
+}
+.form-field label span { color: var(--terracotta); }
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  color: var(--ink);
+  background: var(--paper);
+  transition: all 0.2s ease;
+}
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: var(--terracotta);
+  background: var(--white);
+  box-shadow: 0 0 0 3px rgba(217, 102, 66, 0.12);
+}
+.form-field textarea { resize: vertical; min-height: 110px; }
+.form-field select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%231a3d2e'%3E%3Cpath d='M4 6l4 4 4-4z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 16px;
+  padding-right: 2.5rem;
+}
+.form-submit { width: 100%; justify-content: center; margin-top: 0.5rem; }
+.form-success {
+  display: none;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  background: rgba(26, 61, 46, 0.08);
+  border: 1px solid rgba(26, 61, 46, 0.2);
+  color: var(--forest);
+  border-radius: 10px;
+  margin-top: 1rem;
+  font-size: 0.92rem;
+}
+.form-success.show { display: flex; }
+
+.contact-side { display: flex; flex-direction: column; gap: 1rem; }
+.info-card {
+  background: var(--white);
+  padding: 1.75rem;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+}
+.info-card .label {
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+.info-card h4 {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--forest);
+  margin-bottom: 0.75rem;
+}
+.info-card address {
+  font-style: normal;
+  font-size: 0.92rem;
+  color: var(--ink-mid);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+.info-card .info-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.88rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+}
+.info-card .info-lines strong {
+  display: inline-block;
+  width: 55px;
+  color: var(--ink-light);
+  font-weight: 500;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.info-card .info-lines a { color: var(--forest); font-weight: 500; transition: color 0.2s ease; }
+.info-card .info-lines a:hover { color: var(--terracotta); }
+
+.info-card-dark {
+  background: var(--forest);
+  color: var(--paper);
+  border-color: var(--forest);
+}
+.info-card-dark h4 { color: var(--paper); }
+.info-card-dark .label { color: var(--amber); }
+.info-card-dark p {
+  font-size: 0.9rem;
+  color: rgba(248, 244, 234, 0.8);
+  line-height: 1.6;
+}
+
+/* =================================================================
+   FOOTER
+   ================================================================= */
+.footer {
+  background: var(--forest-dark);
+  color: rgba(248, 244, 234, 0.7);
+  padding: 5rem 0 2rem;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.2fr 1.2fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+.footer-brand .brand { margin-bottom: 1.25rem; }
+.footer-brand .brand-mark { background: var(--terracotta); }
+.footer-brand .brand-name { color: var(--paper); }
+.footer-brand .brand-sub { color: rgba(248, 244, 234, 0.5); }
+.footer-tag {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--amber);
+  line-height: 1.4;
+  margin-bottom: 1rem;
+  max-width: 280px;
+}
+.footer-reg {
+  font-size: 0.8rem;
+  color: rgba(248, 244, 234, 0.5);
+  margin-bottom: 0.5rem;
+}
+.footer-parent {
+  font-size: 0.85rem;
+  color: rgba(248, 244, 234, 0.65);
+  line-height: 1.5;
+}
+.footer-parent strong { color: var(--paper); font-weight: 600; }
+.footer h5 {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 1.2rem;
+  font-weight: 700;
+}
+.footer ul { display: flex; flex-direction: column; gap: 0.65rem; }
+.footer ul a {
+  font-size: 0.9rem;
+  color: rgba(248, 244, 234, 0.7);
+  transition: color 0.2s ease;
+}
+.footer ul a:hover { color: var(--amber); }
+.footer address {
+  font-style: normal;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: rgba(248, 244, 234, 0.7);
+  margin-bottom: 0.75rem;
+}
+.footer-wh li {
+  font-size: 0.86rem;
+  color: rgba(248, 244, 234, 0.7);
+  padding: 0.3rem 0;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+}
+.footer-wh li:last-child { border: none; }
+.footer-bottom {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 2rem 2rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.82rem;
+  color: rgba(248, 244, 234, 0.5);
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* =================================================================
+   SCROLL REVEAL
+   ================================================================= */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s var(--ease), transform 0.8s var(--ease);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* =================================================================
+   RESPONSIVE
+   ================================================================= */
+@media (max-width: 1024px) {
+  .hero-bento {
+    grid-template-columns: 1fr 1fr;
+  }
+  .bento-lede {
+    grid-column: 1 / 3;
+    grid-row: 1;
+    min-height: auto;
+  }
+  .bento-image {
+    grid-column: 1 / 3;
+    grid-row: 2;
+    min-height: 300px;
+  }
+  .bento-stat { grid-row: auto; }
+  .bento-quote { grid-row: auto; }
+  .about-head, .dist-head, .products-head, .customers-head, .cta-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .dist-bento { grid-template-columns: 1fr; }
+  .customers-grid { grid-template-columns: repeat(2, 1fr); }
+  .channel-feature { grid-column: span 2; }
+  .values-strip { grid-template-columns: repeat(5, 1fr); }
+  .contact-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+  .product-card { grid-template-columns: 1fr; }
+  .product-img { min-height: 280px; }
+}
+
+@media (max-width: 768px) {
+  section { padding: 4rem 0; }
+  .container { padding: 0 1.25rem; }
+  .top-strip-inner { padding: 0 1.25rem; }
+  .top-strip-left { display: none; }
+  .nav { padding: 1rem 1.25rem; gap: 1rem; }
+  .nav-links { display: none; }
+  .nav .btn { display: none; }
+  .menu-toggle { display: flex; }
+  .nav-links.open {
+    display: flex;
+    position: fixed;
+    top: 80px;
+    left: 0;
+    right: 0;
+    background: var(--paper);
+    flex-direction: column;
+    padding: 2rem;
+    gap: 1.5rem;
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  }
+  .brand-text { display: none; }
+  .hero-header { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .hero-meta { gap: 1.5rem; }
+  .hero-bento { grid-template-columns: 1fr; gap: 1rem; }
+  .bento-lede, .bento-image { grid-column: 1; }
+  .bento-lede { padding: 2rem; min-height: auto; }
+  .bento-lede-text { font-size: 1.2rem; }
+  .bento-image { min-height: 260px; }
+  .values-strip { grid-template-columns: repeat(2, 1fr); }
+  .value-block { border-right: 1px solid rgba(248, 244, 234, 0.12); border-bottom: 1px solid rgba(248, 244, 234, 0.12); }
+  .value-block:nth-child(2n) { border-right: none; }
+  .about-cards { grid-template-columns: 1fr; }
+  .product-row-a, .product-row-b, .product-row-c { grid-template-columns: 1fr; }
+  .product-body { padding: 2rem; }
+  .product-body h3 { font-size: 1.6rem; }
+  .customers-grid { grid-template-columns: 1fr; }
+  .channel-feature { grid-column: 1; }
+  .contact-form { padding: 2rem; }
+  .form-row { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+  .dist-item { grid-template-columns: 1fr; gap: 0.5rem; }
+  .ticker-track { font-size: 1.4rem; gap: 2rem; }
+  .ticker-track span { gap: 2rem; }
+}
+
+@media (max-width: 480px) {
+  .hero-title { font-size: 2.8rem; }
+  .values-strip { grid-template-columns: 1fr; }
+  .value-block { border-right: none !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOP STRIP -->
+<div class="top-strip">
+  <div class="top-strip-inner">
+    <div class="top-strip-left">
+      <span>Since 1983</span>
+      <span>5 Warehouses · All Sabah</span>
+      <span>A Thong Guan Industries Subsidiary</span>
+    </div>
+    <div class="top-strip-right">
+      <a href="tel:+60887717773">☏ 088-717773</a>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="nav">
+    <a href="#top" class="brand">
+      <div class="brand-mark">U</div>
+      <div class="brand-text">
+        <span class="brand-name">Jaya Uni'ang</span>
+        <span class="brand-sub">嘉联洪 · Fresh. Trusted. Delivered.</span>
+      </div>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#top" class="active">Home</a>
+      <a href="#about">Story</a>
+      <a href="#products">Products</a>
+      <a href="#distribution">Network</a>
+      <a href="#customers">Customers</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn">Get In Touch <span class="btn-arrow">→</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO — BENTO GRID -->
+<section class="hero" id="top">
+  <div class="container">
+    <div class="hero-header">
+      <div class="hero-eyebrow">
+        <span class="hero-eyebrow-dot"></span>
+        FMCG Distribution · Sabah · Since 1983
+      </div>
+      <div class="hero-meta">
+        <div><strong>Founded</strong> Kota Kinabalu · 1983</div>
+        <div><strong>Parent</strong> Thong Guan Industries</div>
+      </div>
+    </div>
+
+    <h1 class="hero-title">
+      Moving what<br>
+      Sabah <em>consumes</em>,<br>
+      <span class="underline">every single day.</span>
+    </h1>
+
+    <div class="hero-bento">
+      <div class="bento bento-lede">
+        <div>
+          <p class="bento-lede-text">From provision stores to five-star hotels, from biscuits to baby diapers — we're the quiet engine behind Sabah's shelves.</p>
+        </div>
+        <div>
+          <p class="bento-lede-body">Jaya Uni'ang Sdn. Bhd. is a leading distributor of fast-moving consumer goods and plastic packaging. A trading house that delivers value to everyday life — across all of East Malaysia.</p>
+          <div class="bento-lede-ctas">
+            <a href="#products" class="btn btn-terra">Browse Products <span class="btn-arrow">→</span></a>
+            <a href="#distribution" class="btn btn-outline">See Network</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bento bento-image">
+        <img src="assets/hero_main.png" alt="FMCG products">
+        <div class="bento-image-badge">
+          <div class="bento-image-badge-label">Everyday essentials</div>
+          <div class="bento-image-badge-title">F&amp;B · Personal Care · Packaging</div>
+        </div>
+      </div>
+
+      <div class="bento bento-stat">
+        <div class="bento-stat-num">40<sup>+</sup></div>
+        <div class="bento-stat-label">Years serving Sabah's consumer economy</div>
+      </div>
+
+      <div class="bento bento-stat bento-stat-alt">
+        <div class="bento-stat-num">5</div>
+        <div class="bento-stat-label">Warehouses across all major port cities</div>
+      </div>
+
+      <div class="bento bento-quote" style="grid-column: 2 / 4;">
+        <p class="bento-quote-text">Your Preferred FMCG Partner in ASEAN and Beyond.</p>
+        <p class="bento-quote-attrib">— Our Vision</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span>Fresh <em>·</em> Trusted <em>·</em> Delivered</span>
+    <span>Fresh <em>·</em> Trusted <em>·</em> Delivered</span>
+    <span>Fresh <em>·</em> Trusted <em>·</em> Delivered</span>
+    <span>Fresh <em>·</em> Trusted <em>·</em> Delivered</span>
+    <span>Fresh <em>·</em> Trusted <em>·</em> Delivered</span>
+    <span>Fresh <em>·</em> Trusted <em>·</em> Delivered</span>
+  </div>
+</div>
+
+<!-- ABOUT / STORY -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-head">
+      <div class="reveal">
+        <div class="about-num"><em>1983</em></div>
+        <div class="about-num-label">The year it all began · Kota Kinabalu</div>
+      </div>
+      <div class="about-body reveal">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">A <em>Sabah original</em> — grown with the state we call home.</h2>
+        <p style="margin-top: 2rem;">Founded in January 1983, Jaya Uni'ang started as a local plastic packaging distributor. Over four decades, we have grown into a full-fledged FMCG distributor — offering <strong>sales, marketing, brand development and logistics</strong> services across Sabah.</p>
+        <p>Today, we are a wholly owned subsidiary of <strong>Thong Guan Industries Bhd</strong>, a Bursa Malaysia listed company headquartered in Sungai Petani, Kedah. Our local Sabah roots, connected to a national manufacturing powerhouse.</p>
+      </div>
+    </div>
+
+    <div class="about-cards">
+      <div class="about-card reveal">
+        <h5>Our Vision</h5>
+        <p>"Your Preferred FMCG Partner in ASEAN and Beyond."</p>
+      </div>
+      <div class="about-card reveal">
+        <h5>Our Mission</h5>
+        <p>"We strive for our customers' expansion while providing our partners learning and growth opportunities."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="values">
+  <div class="container">
+    <div class="values-head reveal">
+      <div>
+        <span class="section-label">What we stand for</span>
+        <h2 class="section-title">Five values that carried us <em>through four decades.</em></h2>
+      </div>
+    </div>
+    <div class="values-strip reveal">
+      <div class="value-block">
+        <span class="value-num">01</span>
+        <h4>Customer First</h4>
+        <p>Every decision starts with what serves the customer best.</p>
+      </div>
+      <div class="value-block">
+        <span class="value-num">02</span>
+        <h4>Teamwork</h4>
+        <p>We win together — across branches, functions, and borders.</p>
+      </div>
+      <div class="value-block">
+        <span class="value-num">03</span>
+        <h4>Innovate</h4>
+        <p>Continuously evolving how we distribute and deliver value.</p>
+      </div>
+      <div class="value-block">
+        <span class="value-num">04</span>
+        <h4>Integrity</h4>
+        <p>We keep our word. Every invoice, every shipment, every time.</p>
+      </div>
+      <div class="value-block">
+        <span class="value-num">05</span>
+        <h4>Gratitude</h4>
+        <p>Thankful to our partners. Caring for our people and community.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+  <div class="container">
+    <div class="products-head">
+      <div class="reveal">
+        <span class="section-label">What we distribute</span>
+        <h2 class="section-title">Three pillars. <em>One trusted partner.</em></h2>
+      </div>
+      <div class="products-head-right reveal">
+        Market coverage for a wide range of fast-moving consumer products — supplying provision stores, supermarkets, wholesalers, hotels, restaurants, and more across all of Sabah.
+      </div>
+    </div>
+
+    <!-- Row A: F&B -->
+    <div class="product-row product-row-a reveal">
+      <article class="product-card">
+        <div class="product-img">
+          <img src="assets/FoodnBeverages.png" alt="Food and beverage">
+        </div>
+        <div class="product-body">
+          <div class="product-cat">
+            <span class="product-cat-num">No. 01</span>
+            <span>Category</span>
+          </div>
+          <h3>Food &amp; <em>Beverage</em></h3>
+          <p>Everyday pantry essentials and indulgences, moved at the pace Sabah consumes them. From breakfast cereals to teatime biscuits.</p>
+          <div class="product-tags">
+            <span class="product-tag">Snack Food</span>
+            <span class="product-tag">Cereals</span>
+            <span class="product-tag">Biscuits</span>
+            <span class="product-tag">Coffee &amp; Tea</span>
+            <span class="product-tag">Confectionery</span>
+          </div>
+          <a href="#contact" class="product-link">
+            Enquire about F&amp;B
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+      <div class="product-side">
+        <div class="product-side-num">★</div>
+        <div>
+          <h4>Top-moving SKUs across all 5 warehouses.</h4>
+          <p>F&amp;B is where Sabah lives and breathes. Daily rotation, trade-friendly pack sizes, and promotional support from our dedicated account teams.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row B: Household -->
+    <div class="product-row product-row-b reveal">
+      <div class="product-side product-side-alt">
+        <div class="product-side-num">❋</div>
+        <div>
+          <h4>Stocked by every household in Sabah.</h4>
+          <p>From detergents to diapers — the essentials every home needs, every month, across every town in Sabah. Reliable supply, reliable brands.</p>
+        </div>
+      </div>
+      <article class="product-card">
+        <div class="product-img">
+          <img src="assets/Premier.png" alt="Household and personal care">
+        </div>
+        <div class="product-body">
+          <div class="product-cat">
+            <span class="product-cat-num">No. 02</span>
+            <span>Category</span>
+          </div>
+          <h3>Household &amp; <em>Personal Care</em></h3>
+          <p>The essentials of a clean home and a well-cared-for family, in every aisle from the major chains to the kampung shop.</p>
+          <div class="product-tags">
+            <span class="product-tag">Detergents</span>
+            <span class="product-tag">Tissues</span>
+            <span class="product-tag">Baby Diapers</span>
+            <span class="product-tag">Personal Care</span>
+            <span class="product-tag">Cleaning</span>
+          </div>
+          <a href="#contact" class="product-link">
+            Enquire about Household
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <!-- Row C: Packaging -->
+    <div class="product-row product-row-c reveal">
+      <article class="product-card">
+        <div class="product-img">
+          <img src="assets/3_sides_sealed_pouches.jpg" alt="Plastic packaging">
+        </div>
+        <div class="product-body">
+          <div class="product-cat">
+            <span class="product-cat-num">No. 03</span>
+            <span>Category</span>
+          </div>
+          <h3>Plastic <em>Packaging</em></h3>
+          <p>Where our story began — industrial-grade packaging manufactured by our sister company, Uniang Plastic Industries.</p>
+          <div class="product-tags">
+            <span class="product-tag">HDPE Bags</span>
+            <span class="product-tag">LDPE Bags</span>
+            <span class="product-tag">PP Bags</span>
+            <span class="product-tag">Stretch Films</span>
+            <span class="product-tag">Food Wrap</span>
+          </div>
+          <a href="#contact" class="product-link">
+            Enquire about Packaging
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+      <div class="product-side product-side-cream">
+        <div class="product-side-num">✦</div>
+        <div>
+          <h4>Direct from our sister manufacturer.</h4>
+          <p>Uniang Plastic Industries — also a Thong Guan subsidiary — manufactures locally in Inanam. Quality controlled from factory to shelf.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DISTRIBUTION -->
+<section class="distribution" id="distribution">
+  <div class="container">
+    <div class="dist-head">
+      <div class="reveal">
+        <span class="section-label">Our network</span>
+        <h2 class="section-title">Five warehouses. <em>One Sabah.</em></h2>
+      </div>
+      <div class="reveal" style="padding-bottom: 0.5rem;">
+        <p style="font-size: 1rem; line-height: 1.65; color: var(--ink-mid); max-width: 420px;">
+          From the west coast to the east, from Beaufort to Tawau — our distribution network reaches every major port city and every town along the way.
+        </p>
+      </div>
+    </div>
+
+    <div class="dist-bento">
+      <div class="dist-map reveal">
+        <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+          <!-- Sabah outline -->
+          <path d="M70 180 Q90 140 140 125 L195 108 Q245 98 295 103 L345 112 Q395 128 425 158 L445 195 Q442 235 418 265 L378 285 Q335 305 295 312 L245 318 Q205 322 165 308 L125 285 Q90 255 75 220 Z"
+                fill="rgba(197, 212, 193, 0.08)"
+                stroke="rgba(197, 212, 193, 0.4)"
+                stroke-width="1.5"
+                stroke-dasharray="5 4"/>
+
+          <!-- Route lines from KK -->
+          <g stroke="rgba(232, 163, 61, 0.5)" stroke-width="1.5" stroke-dasharray="3 3" fill="none">
+            <line x1="185" y1="200" x2="140" y2="255"/>
+            <line x1="185" y1="200" x2="295" y2="150"/>
+            <line x1="185" y1="200" x2="355" y2="220"/>
+            <line x1="185" y1="200" x2="385" y2="270"/>
+          </g>
+
+          <!-- Kota Kinabalu HQ -->
+          <g>
+            <circle cx="185" cy="200" r="32" fill="none" stroke="#d96642" stroke-width="1" opacity="0.25"/>
+            <circle cx="185" cy="200" r="22" fill="none" stroke="#d96642" stroke-width="1.5" opacity="0.5"/>
+            <circle cx="185" cy="200" r="13" fill="#d96642"/>
+            <circle cx="185" cy="200" r="5" fill="#f8f4ea"/>
+            <text x="185" y="178" text-anchor="middle" fill="#f8f4ea" font-family="Playfair Display, serif" font-size="14" font-weight="500">Kota Kinabalu</text>
+            <text x="185" y="164" text-anchor="middle" fill="#e8a33d" font-family="DM Sans, sans-serif" font-size="8" letter-spacing="2" font-weight="600">HEAD OFFICE · 1983</text>
+          </g>
+
+          <!-- Beaufort -->
+          <g>
+            <circle cx="140" cy="255" r="7" fill="#f8f4ea"/>
+            <circle cx="140" cy="255" r="3" fill="#d96642"/>
+            <text x="140" y="278" text-anchor="middle" fill="#f8f4ea" font-family="Playfair Display, serif" font-size="12">Beaufort</text>
+            <text x="140" y="292" text-anchor="middle" fill="rgba(248,244,234,0.5)" font-family="DM Sans, sans-serif" font-size="8">2021</text>
+          </g>
+
+          <!-- Sandakan -->
+          <g>
+            <circle cx="295" cy="150" r="7" fill="#f8f4ea"/>
+            <circle cx="295" cy="150" r="3" fill="#d96642"/>
+            <text x="295" y="138" text-anchor="middle" fill="#f8f4ea" font-family="Playfair Display, serif" font-size="12">Sandakan</text>
+            <text x="295" y="124" text-anchor="middle" fill="rgba(248,244,234,0.5)" font-family="DM Sans, sans-serif" font-size="8">1987</text>
+          </g>
+
+          <!-- Lahad Datu -->
+          <g>
+            <circle cx="355" cy="220" r="7" fill="#f8f4ea"/>
+            <circle cx="355" cy="220" r="3" fill="#d96642"/>
+            <text x="355" y="210" text-anchor="middle" fill="#f8f4ea" font-family="Playfair Display, serif" font-size="12">Lahad Datu</text>
+            <text x="355" y="196" text-anchor="middle" fill="rgba(248,244,234,0.5)" font-family="DM Sans, sans-serif" font-size="8">1989</text>
+          </g>
+
+          <!-- Tawau -->
+          <g>
+            <circle cx="385" cy="270" r="7" fill="#f8f4ea"/>
+            <circle cx="385" cy="270" r="3" fill="#d96642"/>
+            <text x="385" y="293" text-anchor="middle" fill="#f8f4ea" font-family="Playfair Display, serif" font-size="12">Tawau</text>
+            <text x="385" y="307" text-anchor="middle" fill="rgba(248,244,234,0.5)" font-family="DM Sans, sans-serif" font-size="8">1984</text>
+          </g>
+
+          <!-- Compass -->
+          <g transform="translate(55, 55)">
+            <circle cx="0" cy="0" r="18" fill="none" stroke="rgba(248,244,234,0.2)" stroke-width="1"/>
+            <path d="M0,-15 L4,0 L0,15 L-4,0 Z" fill="#e8a33d"/>
+            <text x="0" y="-22" text-anchor="middle" fill="rgba(248,244,234,0.5)" font-family="DM Sans, sans-serif" font-size="8" font-weight="600">N</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="dist-list reveal">
+        <div class="dist-item dist-item-hq">
+          <div class="dist-item-year">'83</div>
+          <div>
+            <div class="dist-item-name">Kota Kinabalu <span class="dist-badge">HQ</span></div>
+            <div class="dist-item-loc">Mile 5, Jalan Penampang, 89500</div>
+          </div>
+          <a href="tel:+60887717773" class="dist-item-tel">088-717773</a>
+        </div>
+        <div class="dist-item">
+          <div class="dist-item-year">'84</div>
+          <div>
+            <div class="dist-item-name">Tawau</div>
+            <div class="dist-item-loc">Lorong Pertama, Off Apas Rd, 91000</div>
+          </div>
+          <a href="tel:+60897778551" class="dist-item-tel">089-778551</a>
+        </div>
+        <div class="dist-item">
+          <div class="dist-item-year">'87</div>
+          <div>
+            <div class="dist-item-name">Sandakan</div>
+            <div class="dist-item-loc">Mile 3, Jalan Utara</div>
+          </div>
+          <a href="tel:+60897214248" class="dist-item-tel">089-214248</a>
+        </div>
+        <div class="dist-item">
+          <div class="dist-item-year">'89</div>
+          <div>
+            <div class="dist-item-name">Lahad Datu</div>
+            <div class="dist-item-loc">Lot 11A, Industrial Tengah Nipah</div>
+          </div>
+          <a href="tel:+60897882170" class="dist-item-tel">089-882170</a>
+        </div>
+        <div class="dist-item">
+          <div class="dist-item-year">'21</div>
+          <div>
+            <div class="dist-item-name">Beaufort <span class="dist-badge">NEW</span></div>
+            <div class="dist-item-loc">West Coast expansion</div>
+          </div>
+          <span class="dist-item-tel" style="color: var(--ink-light);">via HQ</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CUSTOMERS -->
+<section class="customers" id="customers">
+  <div class="container">
+    <div class="customers-head">
+      <div class="reveal">
+        <span class="section-label">Who we serve</span>
+        <h2 class="section-title">From village shops to <em>five-star hotels.</em></h2>
+      </div>
+      <div class="customers-head-right reveal">
+        <p>Our growing list of customers spans every corner of Sabah's consumer economy. Whatever channel you operate in — traditional trade, modern trade, or hospitality — we have a route and a team ready for you.</p>
+      </div>
+    </div>
+
+    <div class="customers-grid">
+      <div class="channel channel-feature reveal">
+        <div class="channel-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13l-1.35-5.3M7 13l-2 4a1 1 0 001 1h12M10 21a1 1 0 100-2 1 1 0 000 2zM18 21a1 1 0 100-2 1 1 0 000 2z"/></svg>
+        </div>
+        <div>
+          <h4>Provision stores &amp; supermarkets</h4>
+          <p>The backbone of Sabah's retail — from the kampung shop to the major chain. Weekly restocking, trade-friendly pricing, and dedicated account support.</p>
+        </div>
+      </div>
+
+      <div class="channel reveal">
+        <div class="channel-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg>
+        </div>
+        <h4>Hotels &amp; Resorts</h4>
+        <p>From beachside resorts to business hotels.</p>
+      </div>
+
+      <div class="channel reveal">
+        <div class="channel-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-5v12L3 14v-3zM11.6 16.8a3 3 0 11-5.8-1.6"/></svg>
+        </div>
+        <h4>Restaurants &amp; Cafés</h4>
+        <p>Consistent supply for F&amp;B operators.</p>
+      </div>
+
+      <div class="channel reveal">
+        <div class="channel-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l2-9h14l2 9M3 12v7a1 1 0 001 1h16a1 1 0 001-1v-7M3 12h18"/></svg>
+        </div>
+        <h4>Petrol Stations</h4>
+        <p>Convenience stores — quick-turn SKUs.</p>
+      </div>
+
+      <div class="channel reveal">
+        <div class="channel-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <h4>Bakeries</h4>
+        <p>Ingredients, packaging, dry goods.</p>
+      </div>
+
+      <div class="channel reveal">
+        <div class="channel-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+        </div>
+        <h4>Hardware Stores</h4>
+        <p>Packaging &amp; household utility.</p>
+      </div>
+
+      <div class="channel reveal">
+        <div class="channel-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-3V5a2 2 0 00-2-2H9a2 2 0 00-2 2v2H4a1 1 0 00-1 1v11a2 2 0 002 2h14a2 2 0 002-2V8a1 1 0 00-1-1zM9 5h6v2H9V5z"/></svg>
+        </div>
+        <h4>Wholesalers</h4>
+        <p>Bulk pricing, scheduled deliveries.</p>
+      </div>
+
+      <div class="channel reveal">
+        <div class="channel-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11H3v10h6V11zM21 3h-6v18h6V3zM15 7H9v14h6V7z"/></svg>
+        </div>
+        <h4>Many More</h4>
+        <p>Schools, pharmacies, caterers &amp; more.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <div class="container">
+    <div class="cta-grid">
+      <div class="reveal">
+        <span class="section-label">Let's partner</span>
+        <h2>Ready to put your brand on <em>every shelf</em> in Sabah?</h2>
+      </div>
+      <div class="cta-right reveal">
+        <p>Whether you're a brand owner seeking distribution, a retailer wanting to stock up, or a future team-mate — reach out and let's talk.</p>
+        <a href="#contact" class="btn btn-terra btn-large">Start the Conversation <span class="btn-arrow">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Get in touch</span>
+      <h2 class="section-title">Let's build the <em>next chapter</em> together.</h2>
+      <p class="section-intro">Drop us a message or reach out to our head office — we'll get back to you within one business day.</p>
+    </div>
+
+    <div class="contact-grid">
+      <form class="contact-form reveal" id="contactForm" onsubmit="event.preventDefault(); document.getElementById('formSuccess').classList.add('show'); this.reset();">
+        <h3>Send us a <em>message.</em></h3>
+        <p>Fields marked * are required.</p>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Full Name <span>*</span></label>
+            <input type="text" id="name" name="name" required placeholder="Your name">
+          </div>
+          <div class="form-field">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company" placeholder="Optional">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="email">Email <span>*</span></label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com">
+          </div>
+          <div class="form-field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="+60 XX-XXXXXXX">
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="topic">Topic <span>*</span></label>
+          <select id="topic" name="topic" required>
+            <option value="">— Please select —</option>
+            <option value="products">Product Enquiries</option>
+            <option value="partnership">Distribution Partnership</option>
+            <option value="career">Career Opportunities</option>
+            <option value="promotions">Promotions &amp; Marketing</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="message">Message <span>*</span></label>
+          <textarea id="message" name="message" required placeholder="Tell us a little about what you need..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-terra btn-large form-submit">Send Message <span class="btn-arrow">→</span></button>
+
+        <div class="form-success" id="formSuccess">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          <div><strong>Message sent.</strong> We'll be in touch shortly.</div>
+        </div>
+      </form>
+
+      <aside class="contact-side reveal">
+        <div class="info-card">
+          <div class="label">Head Office</div>
+          <h4>Kota Kinabalu</h4>
+          <address>
+            Warehouse Mile 5, Jalan Penampang,<br>
+            Penampang, 89500 Kota Kinabalu,<br>
+            Sabah, Malaysia.
+          </address>
+          <div class="info-lines">
+            <div><strong>Tel</strong> <a href="tel:+60887717773">088-717773</a></div>
+            <div><strong>Fax</strong> 088-721933</div>
+            <div><strong>Hours</strong> Mon–Fri · 8:30 – 17:30</div>
+          </div>
+        </div>
+
+        <div class="info-card info-card-dark">
+          <div class="label">Parent Company</div>
+          <h4>Thong Guan Industries Bhd</h4>
+          <p>Listed on Bursa Malaysia (KLSE). Headquartered in Sungai Petani, Kedah.</p>
+        </div>
+
+        <div class="info-card">
+          <div class="label">Sister Company</div>
+          <h4>Uniang Plastic Industries Sdn. Bhd.</h4>
+          <address>
+            11.2km Jalan Tuaran, Inanam,<br>
+            Kota Kinabalu, Sabah.
+          </address>
+          <div class="info-lines">
+            <div><strong>Tel</strong> <a href="tel:+6088423881">088-423881</a></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <div class="brand-mark">U</div>
+          <div class="brand-text">
+            <span class="brand-name">Jaya Uni'ang</span>
+            <span class="brand-sub">嘉联洪有限公司</span>
+          </div>
+        </div>
+        <p class="footer-tag">"Fresh. Trusted. Delivered — across all of Sabah."</p>
+        <p class="footer-reg">Registration No.: 198301000881 (96114-P)</p>
+        <p class="footer-parent">A wholly owned subsidiary of<br><strong>Thong Guan Industries Bhd</strong> (KLSE Listed)</p>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#distribution">Network</a></li>
+          <li><a href="#customers">Customers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Head Office</h5>
+        <address>
+          Warehouse Mile 5,<br>
+          Jalan Penampang,<br>
+          89500 Kota Kinabalu,<br>
+          Sabah, Malaysia.
+        </address>
+        <p style="font-size: 0.88rem;"><strong style="color: var(--paper);">Tel:</strong> 088-717773<br><strong style="color: var(--paper);">Fax:</strong> 088-721933</p>
+      </div>
+      <div>
+        <h5>Our Warehouses</h5>
+        <ul class="footer-wh">
+          <li>Kota Kinabalu · 088-717773</li>
+          <li>Tawau · 089-778551</li>
+          <li>Sandakan · 089-214248</li>
+          <li>Lahad Datu · 089-882170</li>
+          <li>Beaufort · via HQ</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Jaya Uni'ang Sdn. Bhd. All rights reserved.</span>
+    <span>Fresh. Trusted. Delivered — Sabah's FMCG partner since 1983.</span>
+  </div>
+</footer>
+
+<script>
+// Header shadow on scroll
+const header = document.getElementById('header');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 10) header.classList.add('scrolled');
+  else header.classList.remove('scrolled');
+});
+
+// Mobile menu
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+menuToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => navLinks.classList.remove('open'));
+});
+
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Active nav on scroll
+const sections = document.querySelectorAll('section[id]');
+const navAnchors = document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll', () => {
+  let current = 'top';
+  sections.forEach(section => {
+    const top = section.offsetTop - 140;
+    if (window.scrollY >= top) current = section.getAttribute('id');
+  });
+  navAnchors.forEach(a => {
+    a.classList.remove('active');
+    if (a.getAttribute('href') === '#' + current) a.classList.add('active');
+  });
+});
+</script>
+</body>
+</html>
